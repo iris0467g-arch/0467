@@ -1,0 +1,12 @@
+{
+  "epoch": 5,
+  "train_loss": 0.05125740435931177,
+  "known_EER_percent": 8.202439955861454,
+  "threshold": 0.11296547204256058,
+  "known_FRR_percent": 8.202511773940344,
+  "known_FAR_percent": 8.202368137782562,
+  "A05_EER_percent": 35.63275107177921,
+  "A05_accepted": 1933,
+  "A05_FAR_percent": 52.01829924650161,
+  "dev_EER_percent": 13.821174532576963
+}

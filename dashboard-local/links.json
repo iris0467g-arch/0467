@@ -1,0 +1,22 @@
+{
+  "note": "本机链接白名单（只读）。只允许打开 allowed_roots 内的路径；不放入凭证、邮箱、个人身份文件。公开仓库版本不含含姓名的论文稿文件名。",
+  "allowed_roots": [
+    "D:\\Research",
+    "D:\\RawNetData",
+    "E:\\ResearchData"
+  ],
+  "links": [
+    {"name": "课题导航（总入口）", "path": "D:\\Research\\audio_deepfake_docs\\00-课题导航.md", "group": "研究笔记", "kind": "md"},
+    {"name": "开题稿与文献入口（本机）", "path": "D:\\Research\\audio_deepfake_docs\\周一开题", "group": "研究笔记", "kind": "dir"},
+    {"name": "首轮实验记录", "path": "D:\\Research\\audio_deepfake_docs\\首轮实验记录.md", "group": "研究笔记", "kind": "md"},
+    {"name": "研究创新点跟踪", "path": "D:\\Research\\audio_deepfake_docs\\研究创新点跟踪-2.1.md", "group": "研究笔记", "kind": "md"},
+    {"name": "数据清单", "path": "D:\\Research\\audio_deepfake_docs\\数据清单.md", "group": "研究笔记", "kind": "md"},
+    {"name": "RawNet2 阶段报告（PDF）", "path": "D:\\Research\\伪造音频检测\\reports\\study1_20261221\\RawNet2_report.pdf", "group": "报告", "kind": "pdf"},
+    {"name": "原始实验现场 baseline_runs", "path": "D:\\Research\\伪造音频检测\\baseline_runs", "group": "实验目录", "kind": "dir"},
+    {"name": "音频检测脚本目录", "path": "D:\\Research\\伪造音频检测", "group": "实验目录", "kind": "dir"},
+    {"name": "说话人核验 asv05", "path": "D:\\Research\\speaker_verification\\asv05", "group": "实验目录", "kind": "dir"},
+    {"name": "RawNet2 官方代码", "path": "D:\\Research\\rawnet2-antispoofing-main", "group": "实验目录", "kind": "dir"},
+    {"name": "ASVspoof 2019 LA 数据", "path": "D:\\RawNetData\\LA", "group": "数据集", "kind": "dir"},
+    {"name": "AT-ADD 外部数据", "path": "E:\\ResearchData\\AT-ADD", "group": "数据集", "kind": "dir"}
+  ]
+}

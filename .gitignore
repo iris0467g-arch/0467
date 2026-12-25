@@ -1,0 +1,113 @@
+# ============================================================================
+# D:\Research  .gitignore
+# 原则：Git 只收「代码 / 文档 / 轻量 manifest 与 registry 索引 / 报告 / 图件 / 检查脚本」
+#       数据集、权重、大日志、原始分数 CSV、虚拟环境、缓存、含个人身份的论文稿一律只留本机
+# ============================================================================
+
+# ---------- 1. 权重 / 数据 / 大二进制 ----------
+*.pth
+*.pt
+*.ckpt
+*.onnx
+*.npz
+*.npy
+*.wav
+*.flac
+*.mp3
+*.mp4
+*.mkv
+*.avi
+*.mov
+*.rar
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+*.bz2
+*.exe
+*.dll
+*.bin
+*.h5
+*.model
+*.pkl
+*.pickle
+
+# ---------- 2. 数据集与运行产物 ----------
+datasets/
+data/
+checkpoints/
+runs/
+registry/tmp/
+
+# ---------- 3. 环境 / 缓存 ----------
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.idea/
+.vscode/
+.cache/
+.pytest_cache/
+node_modules/
+logs/
+*.log
+!docs/*.log
+
+# ---------- 4. Git 与系统杂项 ----------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ---------- 5. 工具缓存目录（非研究内容） ----------
+/PyCharm_Cache/
+/VS_Cache/
+/VS_Projects/
+/Projects/
+
+# ---------- 6. 含个人身份信息的论文稿 / 课程材料：只留本机 ----------
+/开题相关文档/
+/硕士开题报告/
+/课题报告/
+/语音科研十二课（图解版）/
+/audio_deepfake_docs/
+
+# ---------- 7. 遗留音频实验目录（大文件与原始分数只留本机） ----------
+# audio_deepfake_detection 是指向「伪造音频检测」的目录联接（junction），不跟踪
+/audio_deepfake_detection/
+/伪造音频检测/*
+# 仅放行：顶层源码（27 个 .py）与 reports 下轻量报告
+!/伪造音频检测/*.py
+!/伪造音频检测/reports/
+!/伪造音频检测/reports/**
+
+# 说话人核验：只跟踪 asv05 顶层脚本
+/speaker_verification/*
+!/speaker_verification/asv05/
+/speaker_verification/asv05/*
+!/speaker_verification/asv05/*.py
+
+# RawNet2 官方代码：只跟踪源码、配置与许可证
+/rawnet2-antispoofing-main/*
+!/rawnet2-antispoofing-main/*.py
+!/rawnet2-antispoofing-main/*.yaml
+!/rawnet2-antispoofing-main/requirements.txt
+!/rawnet2-antispoofing-main/README.md
+!/rawnet2-antispoofing-main/LICENSE
+!/rawnet2-antispoofing-main/.gitignore
+
+# ---------- 8. 安全帽检测（另一课题，含数据/权重/视频，整目录留本机） ----------
+/helmet_detector/
+/helmet_detector_backup_20261020/
+/helmet_detector_yolox_v2/
+/helmet_detector_yolox_v2.rar
+/verify_env.py
+
+# ---------- 9. 工作台运行时产物 ----------
+/dashboard-local/__pycache__/
+/dashboard-local/registry/
+/cases/research/__pycache__/
+/cases/research/tmp/
+/exports/

@@ -1,0 +1,51 @@
+{
+  "generated_at": "2026-12-25 16:20:30+0800",
+  "run_id": "full_20261218_192605_171039",
+  "script": "cases/research/plot_profiles.py",
+  "script_sha256": "983124839a8f298af012bbfea1e52221ce334c7dc3ed2e28a7d8e905223a9318",
+  "inputs": [
+    {
+      "path": "metrics.csv",
+      "sha256": "2a3de093ff2574acdc96a80b0d77d458df61de1ecae63b7454dece2cea2bf68b"
+    },
+    {
+      "path": "metrics.json",
+      "sha256": "24a2cebead60c6d00066aa4baf4482c11fac635c075bb4e909717526a890b464"
+    }
+  ],
+  "outputs": [
+    "epoch_eer.png",
+    "epoch_eer.pdf",
+    "per_class_eer.png",
+    "per_class_eer.pdf"
+  ],
+  "specs": [
+    {
+      "chart": "epoch_eer",
+      "type": "line",
+      "x": "epoch",
+      "series": [
+        "dev_EER_percent",
+        "A01_EER_percent",
+        "A02_EER_percent",
+        "A03_EER_percent",
+        "A04_EER_percent",
+        "A05_EER_percent",
+        "A06_EER_percent"
+      ]
+    },
+    {
+      "chart": "per_class_eer",
+      "type": "bar",
+      "items": [
+        "A01_EER_percent",
+        "A02_EER_percent",
+        "A03_EER_percent",
+        "A04_EER_percent",
+        "A05_EER_percent",
+        "A06_EER_percent"
+      ]
+    }
+  ],
+  "palette": "Okabe-Ito (colorblind-friendly)"
+}

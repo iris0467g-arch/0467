@@ -1,0 +1,2 @@
+epoch,train_loss,dev_EER_percent,A01_EER_percent,A02_EER_percent,A03_EER_percent,A04_EER_percent,A05_EER_percent,A06_EER_percent
+1,0.42815180183124085,12.6382,1.91687,16.0122,9.89662,6.75248,21.34511,14.08188

@@ -1,0 +1,42 @@
+{
+  "generated_at": "2026-12-25 16:20:29+0800",
+  "run_id": "holdout_A06_20261218_213743_969255",
+  "script": "cases/research/plot_profiles.py",
+  "script_sha256": "983124839a8f298af012bbfea1e52221ce334c7dc3ed2e28a7d8e905223a9318",
+  "inputs": [
+    {
+      "path": "metrics.csv",
+      "sha256": "7cc64655f9bd0ec4ef2a52a628315ea9509e29394896570834894d00cf2158ae"
+    },
+    {
+      "path": "metrics.json",
+      "sha256": "1d4dd6a233496a3921bfbf5f2a1c73726ab026e535068937ac303c01eed29e08"
+    }
+  ],
+  "outputs": [
+    "epoch_eer.png",
+    "epoch_eer.pdf",
+    "per_class_eer.png",
+    "per_class_eer.pdf"
+  ],
+  "specs": [
+    {
+      "chart": "epoch_eer",
+      "type": "line",
+      "x": "epoch",
+      "series": [
+        "known_EER_percent",
+        "A06_EER_percent",
+        "dev_EER_percent"
+      ]
+    },
+    {
+      "chart": "per_class_eer",
+      "type": "bar",
+      "items": [
+        "A06_EER_percent"
+      ]
+    }
+  ],
+  "palette": "Okabe-Ito (colorblind-friendly)"
+}

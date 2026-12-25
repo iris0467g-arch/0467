@@ -1,0 +1,2 @@
+epoch,train_loss,known_EER_percent,threshold,known_FRR_percent,known_FAR_percent,A06_EER_percent,A06_accepted,A06_FAR_percent,dev_EER_percent
+1,0.8001543794359479,47.5,0.4972168207168579,50.0,40.0,25.0,1,25.0,45.833333333333336

@@ -1,0 +1,69 @@
+{
+  "run_id": "full_20261218_190432_494285",
+  "state": "已完成",
+  "captured_at": "2026-12-25 16:19:46+0800",
+  "source_dir": "伪造音频检测/baseline_runs/full_20261218_190432_494285",
+  "config_file": "run.json",
+  "config": {
+    "seed": 42,
+    "epochs": 1,
+    "train_size": 25380,
+    "dev_size": 24844,
+    "mode": "full",
+    "optimizer": "Adam",
+    "lr": 0.0001,
+    "weight_decay": 0.0001,
+    "batch_size": 4,
+    "samples": 64600,
+    "class_weights": [
+      1.0,
+      9.0
+    ],
+    "torch": "2.7.1+cu128",
+    "device": "cuda",
+    "data": "D:\\RawNetData\\LA",
+    "model_dir": "D:\\Research\\rawnet2-antispoofing-main"
+  },
+  "config_sha256": "6ecef3f41cbecd3029fc3dae815b9e2c0f7a382aa107f6816e933052a85368b2",
+  "code_commit": null,
+  "seed": 42,
+  "metrics_source": "metrics.json(已有)",
+  "metrics": {
+    "epoch": 1,
+    "train_loss": 0.42815180183124085,
+    "dev_EER_percent": 12.6382,
+    "A01_EER_percent": 1.91687,
+    "A02_EER_percent": 16.0122,
+    "A03_EER_percent": 9.89662,
+    "A04_EER_percent": 6.75248,
+    "A05_EER_percent": 21.34511,
+    "A06_EER_percent": 14.08188
+  },
+  "metrics_sha256": "74a6d7149fb51312f8c2d7a50717057567a9290d57d96221cda1e3210069d400",
+  "checkpoint": "epoch_01.pth",
+  "checkpoint_sha256": "7a96c0bda893610be9e329e24b7d863dc3b3434e4afaa919949b713312d08377",
+  "log_lines": 50,
+  "artifacts": [
+    {
+      "path": "run.json",
+      "size": 395,
+      "sha256": "6ecef3f41cbecd3029fc3dae815b9e2c0f7a382aa107f6816e933052a85368b2"
+    },
+    {
+      "path": "metrics.json",
+      "size": 266,
+      "sha256": "74a6d7149fb51312f8c2d7a50717057567a9290d57d96221cda1e3210069d400"
+    },
+    {
+      "path": "metrics.csv",
+      "size": 211,
+      "sha256": "e38ca6b4c52ab9a5c6af41c176f76bda3237a0632f7b260b9d2d81e64f7d6d5e"
+    },
+    {
+      "path": "epoch_01.pth",
+      "size": 101809945,
+      "sha256": "7a96c0bda893610be9e329e24b7d863dc3b3434e4afaa919949b713312d08377"
+    }
+  ],
+  "notes": ""
+}

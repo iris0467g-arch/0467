@@ -1,0 +1,53 @@
+{
+  "generated_at": "2026-12-25 16:20:30+0800",
+  "figures": [
+    {
+      "run_id": "full_20261218_192605_171039",
+      "name": "epoch_eer.pdf",
+      "path": "experiments/v1/rawnet2_la/full_20261218_192605_171039/figures/epoch_eer.pdf",
+      "kind": "pdf"
+    },
+    {
+      "run_id": "full_20261218_192605_171039",
+      "name": "epoch_eer.png",
+      "path": "experiments/v1/rawnet2_la/full_20261218_192605_171039/figures/epoch_eer.png",
+      "kind": "png"
+    },
+    {
+      "run_id": "full_20261218_192605_171039",
+      "name": "per_class_eer.pdf",
+      "path": "experiments/v1/rawnet2_la/full_20261218_192605_171039/figures/per_class_eer.pdf",
+      "kind": "pdf"
+    },
+    {
+      "run_id": "full_20261218_192605_171039",
+      "name": "per_class_eer.png",
+      "path": "experiments/v1/rawnet2_la/full_20261218_192605_171039/figures/per_class_eer.png",
+      "kind": "png"
+    },
+    {
+      "run_id": "holdout_A06_20261218_213743_969255",
+      "name": "epoch_eer.pdf",
+      "path": "experiments/v1/rawnet2_la/holdout_A06_20261218_213743_969255/figures/epoch_eer.pdf",
+      "kind": "pdf"
+    },
+    {
+      "run_id": "holdout_A06_20261218_213743_969255",
+      "name": "epoch_eer.png",
+      "path": "experiments/v1/rawnet2_la/holdout_A06_20261218_213743_969255/figures/epoch_eer.png",
+      "kind": "png"
+    },
+    {
+      "run_id": "holdout_A06_20261218_213743_969255",
+      "name": "per_class_eer.pdf",
+      "path": "experiments/v1/rawnet2_la/holdout_A06_20261218_213743_969255/figures/per_class_eer.pdf",
+      "kind": "pdf"
+    },
+    {
+      "run_id": "holdout_A06_20261218_213743_969255",
+      "name": "per_class_eer.png",
+      "path": "experiments/v1/rawnet2_la/holdout_A06_20261218_213743_969255/figures/per_class_eer.png",
+      "kind": "png"
+    }
+  ]
+}

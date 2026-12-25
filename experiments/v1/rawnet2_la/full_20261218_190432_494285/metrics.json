@@ -1,0 +1,11 @@
+{
+  "epoch": 1,
+  "train_loss": 0.42815180183124085,
+  "dev_EER_percent": 12.6382,
+  "A01_EER_percent": 1.91687,
+  "A02_EER_percent": 16.0122,
+  "A03_EER_percent": 9.89662,
+  "A04_EER_percent": 6.75248,
+  "A05_EER_percent": 21.34511,
+  "A06_EER_percent": 14.08188
+}

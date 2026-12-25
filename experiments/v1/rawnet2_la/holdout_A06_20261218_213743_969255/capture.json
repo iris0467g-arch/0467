@@ -1,0 +1,92 @@
+{
+  "run_id": "holdout_A06_20261218_213743_969255",
+  "state": "已完成",
+  "captured_at": "2026-12-25 16:19:45+0800",
+  "source_dir": "伪造音频检测/baseline_runs/holdout_A06_20261218_213743_969255",
+  "config_file": "run.json",
+  "config": {
+    "seed": 42,
+    "epochs": 5,
+    "train_size": 21580,
+    "dev_size": 24844,
+    "mode": "holdout_A06",
+    "threshold_source": "dev bonafide + A01-A05",
+    "final_epoch": 5,
+    "optimizer": "Adam",
+    "lr": 0.0001,
+    "weight_decay": 0.0001,
+    "batch_size": 4,
+    "samples": 64600,
+    "class_weights": [
+      1.0,
+      9.0
+    ],
+    "torch": "2.7.1+cu128",
+    "device": "cuda",
+    "data": "D:\\RawNetData\\LA",
+    "model_dir": "D:\\Research\\rawnet2-antispoofing-main"
+  },
+  "config_sha256": "6423c3cb5023c7ce2ceb9058cec355d401707fe860c3ac7364ffb423294f82a3",
+  "code_commit": null,
+  "seed": 42,
+  "metrics_source": "metrics.json(已有)",
+  "metrics": {
+    "epoch": 5,
+    "train_loss": 0.04657416893865658,
+    "known_EER_percent": 1.9607095964161936,
+    "threshold": 0.6803880929946899,
+    "known_FRR_percent": 1.9623233908948194,
+    "known_FAR_percent": 1.9590958019375673,
+    "A06_EER_percent": 39.40032749043974,
+    "A06_accepted": 3311,
+    "A06_FAR_percent": 89.10118406889129,
+    "dev_EER_percent": 11.621179066973315
+  },
+  "metrics_sha256": "1d4dd6a233496a3921bfbf5f2a1c73726ab026e535068937ac303c01eed29e08",
+  "checkpoint": "epoch_05.pth",
+  "checkpoint_sha256": "476c95cf8a88bf7a2cfb46278e4ebe10e48f98a345ee6a63c37b779be10712a5",
+  "log_lines": 206,
+  "artifacts": [
+    {
+      "path": "run.json",
+      "size": 472,
+      "sha256": "6423c3cb5023c7ce2ceb9058cec355d401707fe860c3ac7364ffb423294f82a3"
+    },
+    {
+      "path": "metrics.json",
+      "size": 363,
+      "sha256": "1d4dd6a233496a3921bfbf5f2a1c73726ab026e535068937ac303c01eed29e08"
+    },
+    {
+      "path": "metrics.csv",
+      "size": 711,
+      "sha256": "7cc64655f9bd0ec4ef2a52a628315ea9509e29394896570834894d00cf2158ae"
+    },
+    {
+      "path": "epoch_01.pth",
+      "size": 101809945,
+      "sha256": "79f8c6021fe0bbe2d490a9885383e1dc35553f923d4380989f205a70ec4cca60"
+    },
+    {
+      "path": "epoch_02.pth",
+      "size": 101809945,
+      "sha256": "c6aaf5b3964b9f9676d62e4a3b4828a65be82914499ad49c339572779315aa2b"
+    },
+    {
+      "path": "epoch_03.pth",
+      "size": 101809945,
+      "sha256": "0a6afed95a56d6025cd8ca50220b30ba5fc95bed9a0ee9224d3440cd175a6a55"
+    },
+    {
+      "path": "epoch_04.pth",
+      "size": 101809945,
+      "sha256": "b5a69fb169f5110153a4528d8ac41d16288c302cd751ae07f18b27760b58adf0"
+    },
+    {
+      "path": "epoch_05.pth",
+      "size": 101809945,
+      "sha256": "476c95cf8a88bf7a2cfb46278e4ebe10e48f98a345ee6a63c37b779be10712a5"
+    }
+  ],
+  "notes": ""
+}
